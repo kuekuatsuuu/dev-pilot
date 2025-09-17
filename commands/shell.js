@@ -1,5 +1,5 @@
-import { callGeminiAPI } from "../services/gemini";
-import { cyan, green } from "chalk";
+import { callGeminiAPI } from "../services/gemini.js";
+import chalk from "chalk";
 
 async function generateShellCommand(description) {
   const prompt = `
@@ -15,9 +15,9 @@ async function generateShellCommand(description) {
     `Generating shell command for: "${description}"`
   );
   if (shellCommand) {
-    console.log(cyan("\nGenerated Command:\n"));
-    console.log(green(shellCommand));
+    console.log(chalk.cyan("\n✨ Generated Command:\n"));
+    console.log(chalk.green(shellCommand));
   }
 }
 
-export default { generateShellCommand };
+export { generateShellCommand };
