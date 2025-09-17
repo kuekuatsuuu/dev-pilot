@@ -1,0 +1,28 @@
+{
+  "name": "dev-pilot",
+  "version": "1.0.0",
+  "description": "An AI-powered command-line assistant for developers.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "dev-pilot": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "developer-tool"
+  ],
+  "author": "Akash Abraham",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.14.1",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "inquirer": "^8.2.4",
+    "ora": "^5.4.1"
+  }
+}
